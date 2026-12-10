@@ -3,10 +3,10 @@
 /artifacts
 /*.mpk
 /*.safetensors
-.env
 .idea
-.vscode
 .DS_Store
 website/node_modules/
 website/build/
 website/.docusaurus/
+config.bat
+node_modules
